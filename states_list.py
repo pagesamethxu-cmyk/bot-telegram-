@@ -1,0 +1,3 @@
+# Conversation states
+EMAIL, PASSWORD, CATEGORY, PRICE, PHOTO, QUANTITY = range(6)
+EDIT_CHOOSE, EDIT_PRICE, EDIT_PHOTO = range(6, 9)
